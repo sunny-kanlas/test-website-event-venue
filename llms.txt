@@ -1,0 +1,26 @@
+# Shubh Mangal Banquets & Lawns
+
+> Wedding and event venue on Wardha Road, Nagpur, Maharashtra. Air-conditioned banquet hall (up to 600 guests), open lawn (up to 1,500 guests) and a party hall (150 guests), with in-house catering and decoration.
+
+Shubh Mangal Banquets & Lawns on Wardha Road, Nagpur is a wedding and event venue with an air-conditioned banquet hall for 600 guests, a lawn for 1,500 and in-house vegetarian and non-vegetarian catering.
+
+- Address: Plot 7, Wardha Road, near Chhatrapati Square, Nagpur, Maharashtra 440015, India
+- Phone: +91 712 274 6391
+- Visiting hours: Every day 10:00–20:00
+- Spaces: Banquet hall (600), lawn (1,500), party hall (150)
+- Catering: Veg from ₹1,100 per plate, non-veg from ₹1,450 per plate
+- Parking: 200 cars
+- Founded: 2008
+
+## Pages
+
+- [Home](https://sunny-kanlas.github.io/test-website-event-venue/): Venue overview, visiting hours and FAQ
+- [About](https://sunny-kanlas.github.io/test-website-event-venue/about.html): Venue story and team
+- [Weddings](https://sunny-kanlas.github.io/test-website-event-venue/weddings.html): Wedding functions and packages
+- [Corporate](https://sunny-kanlas.github.io/test-website-event-venue/corporate-events.html): Corporate event services
+- [Parties](https://sunny-kanlas.github.io/test-website-event-venue/parties.html): Party hall
+- [Capacity](https://sunny-kanlas.github.io/test-website-event-venue/capacity-layouts.html): Capacity table
+- [Gallery](https://sunny-kanlas.github.io/test-website-event-venue/gallery.html): Event photos
+- [Enquiry](https://sunny-kanlas.github.io/test-website-event-venue/enquiry.html): Event enquiry form
+- [Contact](https://sunny-kanlas.github.io/test-website-event-venue/contact.html): Address and phone
+- [Blog](https://sunny-kanlas.github.io/test-website-event-venue/blog.html): Wedding planning articles
